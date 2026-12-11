@@ -1,0 +1,11 @@
+{
+  "total": 11,
+  "sampleDays": 3,
+  "triggered": 0,
+  "targetFirst": 0,
+  "stopFirst": 0,
+  "return20Count": 0,
+  "avgReturn20": null,
+  "avgHs300Return20": null,
+  "sampleNote": "样本还少，先别下结论"
+}

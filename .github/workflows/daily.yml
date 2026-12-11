@@ -1,0 +1,67 @@
+name: Daily panel data
+
+on:
+  schedule:
+    # 15:35, 16:30 and 18:00 Beijing time on weekdays.
+    - cron: '35 7 * * 1-5'
+    - cron: '30 8 * * 1-5'
+    - cron: '0 10 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-panel-daily
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check if today's report already exists
+        id: check
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          if [ -f out/today.json ] && python3 - "$TODAY" <<'EOF'
+          import json, sys
+          try:
+              data = json.load(open("out/today.json"))
+          except Exception:
+              sys.exit(1)
+          sys.exit(0 if data.get("dataDate") == sys.argv[1] else 1)
+          EOF
+          then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "today.json for $TODAY already exists, skipping"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install dependencies
+        if: steps.check.outputs.skip != 'true'
+        run: pip install -r requirements.txt
+      - name: Run daily panel job
+        if: steps.check.outputs.skip != 'true'
+        env:
+          LLM_CUSTOM_API_KEY: ${{ secrets.LLM_CUSTOM_API_KEY }}
+        run: python -m panel.daily
+      - name: Commit and push results
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add out/ data/grade_state.json
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "daily panel data ${{ steps.check.outputs.today }}"
+            git push
+          fi

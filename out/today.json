@@ -1,0 +1,329 @@
+{
+  "dataDate": "2026-12-11",
+  "generatedAt": "2026-12-11T22:17:59+08:00",
+  "market": {
+    "stance": "观望",
+    "note": "上涨 2923 只、下跌 2479 只，规则判断市场观望。",
+    "upCount": 2923,
+    "downCount": 2479,
+    "limitUp": 67,
+    "limitDown": 14,
+    "turnoverYi": 17228.0,
+    "marketSource": "rules"
+  },
+  "stocks": [
+    {
+      "code": "002265",
+      "name": "建设工业",
+      "source": "watchlist",
+      "ruleScore": 15,
+      "ruleLevel": "偏弱",
+      "ruleHistory": [
+        {
+          "date": "2026-12-09",
+          "code": "002265",
+          "score": 40,
+          "grade": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "code": "002265",
+          "score": 33,
+          "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-11",
+          "code": "002265",
+          "score": 24,
+          "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-11",
+          "code": "002265",
+          "score": 15,
+          "grade": "偏弱"
+        }
+      ],
+      "modelLevel": null,
+      "confidence": null,
+      "summary": null,
+      "support": 16.69,
+      "resistance": 23.91,
+      "breakoutBuy": 23.91,
+      "target": 25.82,
+      "stopLoss": 16.19
+    },
+    {
+      "code": "002896",
+      "name": "中大力德",
+      "source": "watchlist",
+      "ruleScore": 44,
+      "ruleLevel": "观望",
+      "ruleHistory": [
+        {
+          "date": "2026-12-11",
+          "code": "002896",
+          "score": 44,
+          "grade": "观望"
+        }
+      ],
+      "modelLevel": null,
+      "confidence": null,
+      "summary": null,
+      "support": 47.51,
+      "resistance": 64.68,
+      "breakoutBuy": 60.6,
+      "target": 65.45,
+      "stopLoss": 46.08
+    },
+    {
+      "code": "600489",
+      "name": "中金黄金",
+      "source": "watchlist",
+      "ruleScore": 55,
+      "ruleLevel": "观望",
+      "ruleHistory": [
+        {
+          "date": "2026-12-11",
+          "code": "600489",
+          "score": 55,
+          "grade": "观望"
+        }
+      ],
+      "modelLevel": null,
+      "confidence": null,
+      "summary": null,
+      "support": 16.15,
+      "resistance": 25.32,
+      "breakoutBuy": 19.72,
+      "target": 25.32,
+      "stopLoss": 15.67
+    },
+    {
+      "code": "600570",
+      "name": "恒生电子",
+      "source": "watchlist",
+      "ruleScore": 96,
+      "ruleLevel": "偏强",
+      "ruleHistory": [
+        {
+          "date": "2026-12-11",
+          "code": "600570",
+          "score": 95,
+          "grade": "偏强"
+        },
+        {
+          "date": "2026-12-11",
+          "code": "600570",
+          "score": 96,
+          "grade": "偏强"
+        }
+      ],
+      "modelLevel": null,
+      "confidence": null,
+      "summary": null,
+      "support": 18.16,
+      "resistance": 24.3,
+      "breakoutBuy": 24.3,
+      "target": 26.24,
+      "stopLoss": 17.62
+    }
+  ],
+  "picks": [
+    {
+      "code": "600642",
+      "name": "申能股份",
+      "industry": "公用事业",
+      "score": 89,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "突破前高",
+      "refPrice": 9.92,
+      "support": 9.14,
+      "breakoutBuy": 9.89,
+      "target": 10.68,
+      "stopLoss": 8.87
+    },
+    {
+      "code": "601818",
+      "name": "光大银行",
+      "industry": "银行",
+      "score": 89,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "多因子优选",
+      "refPrice": 3.16,
+      "support": 3.15,
+      "breakoutBuy": 3.3,
+      "target": 3.56,
+      "stopLoss": 3.06
+    },
+    {
+      "code": "601607",
+      "name": "上海医药",
+      "industry": "医药生物",
+      "score": 87,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "多因子优选",
+      "refPrice": 16.44,
+      "support": 15.75,
+      "breakoutBuy": 16.77,
+      "target": 18.11,
+      "stopLoss": 15.28
+    }
+  ],
+  "alertLevels": [
+    {
+      "code": "600642",
+      "type": "pullback",
+      "price": 9.14,
+      "direction": "down",
+      "text": "↓ 申能股份 {price}，回到回踩买点 9.14 附近。"
+    },
+    {
+      "code": "600642",
+      "type": "breakout",
+      "price": 9.89,
+      "direction": "up",
+      "text": "↑ 申能股份 {price}，涨过突破买点 9.89，开始走强。"
+    },
+    {
+      "code": "601818",
+      "type": "pullback",
+      "price": 3.15,
+      "direction": "down",
+      "text": "↓ 光大银行 {price}，回到回踩买点 3.15 附近。"
+    },
+    {
+      "code": "601818",
+      "type": "breakout",
+      "price": 3.3,
+      "direction": "up",
+      "text": "↑ 光大银行 {price}，涨过突破买点 3.30，开始走强。"
+    },
+    {
+      "code": "601607",
+      "type": "pullback",
+      "price": 15.75,
+      "direction": "down",
+      "text": "↓ 上海医药 {price}，回到回踩买点 15.75 附近。"
+    },
+    {
+      "code": "601607",
+      "type": "breakout",
+      "price": 16.77,
+      "direction": "up",
+      "text": "↑ 上海医药 {price}，涨过突破买点 16.77，开始走强。"
+    },
+    {
+      "code": "002265",
+      "type": "support",
+      "price": 16.69,
+      "direction": "down",
+      "text": "⚠ 建设工业 {price}，跌破支撑 16.69。"
+    },
+    {
+      "code": "002265",
+      "type": "stopLoss",
+      "price": 16.19,
+      "direction": "down",
+      "text": "⚠ 建设工业 {price}，跌破止损 16.19。"
+    },
+    {
+      "code": "002265",
+      "type": "target",
+      "price": 25.82,
+      "direction": "up",
+      "text": "↑ 建设工业 {price}，到达目标 25.82。"
+    },
+    {
+      "code": "002896",
+      "type": "support",
+      "price": 47.51,
+      "direction": "down",
+      "text": "⚠ 中大力德 {price}，跌破支撑 47.51。"
+    },
+    {
+      "code": "002896",
+      "type": "stopLoss",
+      "price": 46.08,
+      "direction": "down",
+      "text": "⚠ 中大力德 {price}，跌破止损 46.08。"
+    },
+    {
+      "code": "002896",
+      "type": "target",
+      "price": 65.45,
+      "direction": "up",
+      "text": "↑ 中大力德 {price}，到达目标 65.45。"
+    },
+    {
+      "code": "600489",
+      "type": "support",
+      "price": 16.15,
+      "direction": "down",
+      "text": "⚠ 中金黄金 {price}，跌破支撑 16.15。"
+    },
+    {
+      "code": "600489",
+      "type": "stopLoss",
+      "price": 15.67,
+      "direction": "down",
+      "text": "⚠ 中金黄金 {price}，跌破止损 15.67。"
+    },
+    {
+      "code": "600489",
+      "type": "target",
+      "price": 25.32,
+      "direction": "up",
+      "text": "↑ 中金黄金 {price}，到达目标 25.32。"
+    },
+    {
+      "code": "600570",
+      "type": "support",
+      "price": 18.16,
+      "direction": "down",
+      "text": "⚠ 恒生电子 {price}，跌破支撑 18.16。"
+    },
+    {
+      "code": "600570",
+      "type": "stopLoss",
+      "price": 17.62,
+      "direction": "down",
+      "text": "⚠ 恒生电子 {price}，跌破止损 17.62。"
+    },
+    {
+      "code": "600570",
+      "type": "target",
+      "price": 26.24,
+      "direction": "up",
+      "text": "↑ 恒生电子 {price}，到达目标 26.24。"
+    }
+  ],
+  "scorecard": {
+    "total": 11,
+    "sampleDays": 3,
+    "triggered": 0,
+    "targetFirst": 0,
+    "stopFirst": 0,
+    "return20Count": 0,
+    "avgReturn20": null,
+    "avgHs300Return20": null,
+    "sampleNote": "样本还少，先别下结论"
+  },
+  "llmAvailable": false,
+  "llmNote": "LLM skipped by --no-llm; rule-based fields only"
+}
