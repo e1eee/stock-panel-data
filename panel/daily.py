@@ -727,10 +727,13 @@ def main(argv: list[str] | None = None) -> int:
             except (TypeError, ValueError):
                 pass
         today_rule_row = {"date": date_str, "code": code, "score": score, "grade": grade}
+        # Drop any row already dated today (e.g. the seed history for the
+        # first run) so one date never appears twice in the displayed list.
         rule_history = [
             {"date": str(r.get("date")), "code": str(r.get("code")), "score": r.get("score"), "grade": r.get("grade")}
-            for r in history_by_code.get(code, [])[-10:]
-        ]
+            for r in history_by_code.get(code, [])
+            if str(r.get("date")) != date_str
+        ][-10:]
         rule_history.append(today_rule_row)
         stocks.append(
             {

@@ -1,6 +1,6 @@
 {
   "dataDate": "2026-12-11",
-  "generatedAt": "2026-12-11T22:17:59+08:00",
+  "generatedAt": "2026-12-11T22:24:29+08:00",
   "market": {
     "stance": "观望",
     "note": "上涨 2923 只、下跌 2479 只，规则判断市场观望。",
@@ -29,12 +29,6 @@
           "date": "2026-12-10",
           "code": "002265",
           "score": 33,
-          "grade": "偏弱"
-        },
-        {
-          "date": "2026-12-11",
-          "code": "002265",
-          "score": 24,
           "grade": "偏弱"
         },
         {
@@ -109,12 +103,6 @@
         {
           "date": "2026-12-11",
           "code": "600570",
-          "score": 95,
-          "grade": "偏强"
-        },
-        {
-          "date": "2026-12-11",
-          "code": "600570",
           "score": 96,
           "grade": "偏强"
         }
@@ -130,24 +118,6 @@
     }
   ],
   "picks": [
-    {
-      "code": "600642",
-      "name": "申能股份",
-      "industry": "公用事业",
-      "score": 89,
-      "grade": "优秀",
-      "reasonTags": [
-        "估值低",
-        "成交活跃",
-        "交投活跃"
-      ],
-      "pattern": "突破前高",
-      "refPrice": 9.92,
-      "support": 9.14,
-      "breakoutBuy": 9.89,
-      "target": 10.68,
-      "stopLoss": 8.87
-    },
     {
       "code": "601818",
       "name": "光大银行",
@@ -167,9 +137,27 @@
       "stopLoss": 3.06
     },
     {
-      "code": "601607",
-      "name": "上海医药",
-      "industry": "医药生物",
+      "code": "600642",
+      "name": "申能股份",
+      "industry": "公用事业",
+      "score": 89,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "突破前高",
+      "refPrice": 9.92,
+      "support": 9.14,
+      "breakoutBuy": 9.89,
+      "target": 10.68,
+      "stopLoss": 8.87
+    },
+    {
+      "code": "600177",
+      "name": "雅戈尔",
+      "industry": "纺织服饰",
       "score": 87,
       "grade": "优秀",
       "reasonTags": [
@@ -178,28 +166,14 @@
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 16.44,
-      "support": 15.75,
-      "breakoutBuy": 16.77,
-      "target": 18.11,
-      "stopLoss": 15.28
+      "refPrice": 9.31,
+      "support": 8.36,
+      "breakoutBuy": 9.62,
+      "target": 10.39,
+      "stopLoss": 8.11
     }
   ],
   "alertLevels": [
-    {
-      "code": "600642",
-      "type": "pullback",
-      "price": 9.14,
-      "direction": "down",
-      "text": "↓ 申能股份 {price}，回到回踩买点 9.14 附近。"
-    },
-    {
-      "code": "600642",
-      "type": "breakout",
-      "price": 9.89,
-      "direction": "up",
-      "text": "↑ 申能股份 {price}，涨过突破买点 9.89，开始走强。"
-    },
     {
       "code": "601818",
       "type": "pullback",
@@ -215,18 +189,32 @@
       "text": "↑ 光大银行 {price}，涨过突破买点 3.30，开始走强。"
     },
     {
-      "code": "601607",
+      "code": "600642",
       "type": "pullback",
-      "price": 15.75,
+      "price": 9.14,
       "direction": "down",
-      "text": "↓ 上海医药 {price}，回到回踩买点 15.75 附近。"
+      "text": "↓ 申能股份 {price}，回到回踩买点 9.14 附近。"
     },
     {
-      "code": "601607",
+      "code": "600642",
       "type": "breakout",
-      "price": 16.77,
+      "price": 9.89,
       "direction": "up",
-      "text": "↑ 上海医药 {price}，涨过突破买点 16.77，开始走强。"
+      "text": "↑ 申能股份 {price}，涨过突破买点 9.89，开始走强。"
+    },
+    {
+      "code": "600177",
+      "type": "pullback",
+      "price": 8.36,
+      "direction": "down",
+      "text": "↓ 雅戈尔 {price}，回到回踩买点 8.36 附近。"
+    },
+    {
+      "code": "600177",
+      "type": "breakout",
+      "price": 9.62,
+      "direction": "up",
+      "text": "↑ 雅戈尔 {price}，涨过突破买点 9.62，开始走强。"
     },
     {
       "code": "002265",
@@ -314,7 +302,7 @@
     }
   ],
   "scorecard": {
-    "total": 11,
+    "total": 12,
     "sampleDays": 3,
     "triggered": 0,
     "targetFirst": 0,
