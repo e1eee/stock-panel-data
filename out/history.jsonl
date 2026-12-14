@@ -9,3 +9,6 @@
 {"date": "2026-12-11", "code": "601818", "name": "光大银行", "industry": "银行", "score": 89, "ref_price": 3.16, "buy_point_pullback": 3.15, "buy_point_breakout": 3.3, "target": 3.56, "stop_loss": 3.06}
 {"date": "2026-12-11", "code": "600642", "name": "申能股份", "industry": "公用事业", "score": 89, "ref_price": 9.92, "buy_point_pullback": 9.14, "buy_point_breakout": 9.89, "target": 10.68, "stop_loss": 8.87}
 {"date": "2026-12-11", "code": "600177", "name": "雅戈尔", "industry": "纺织服饰", "score": 87, "ref_price": 9.31, "buy_point_pullback": 8.36, "buy_point_breakout": 9.62, "target": 10.39, "stop_loss": 8.11}
+{"date": "2026-12-14", "code": "601668", "name": "中国建筑", "industry": "建筑装饰", "score": 90, "ref_price": 4.84, "buy_point_pullback": 4.5, "buy_point_breakout": 4.76, "target": 5.14, "stop_loss": 4.37}
+{"date": "2026-12-14", "code": "601818", "name": "光大银行", "industry": "银行", "score": 86, "ref_price": 3.25, "buy_point_pullback": 3.15, "buy_point_breakout": 3.3, "target": 3.56, "stop_loss": 3.06}
+{"date": "2026-12-14", "code": "600177", "name": "雅戈尔", "industry": "纺织服饰", "score": 84, "ref_price": 9.8, "buy_point_pullback": 8.58, "buy_point_breakout": 9.62, "target": 10.39, "stop_loss": 8.32}

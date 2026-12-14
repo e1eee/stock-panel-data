@@ -1,22 +1,22 @@
 {
-  "dataDate": "2026-12-11",
-  "generatedAt": "2026-12-11T22:24:29+08:00",
+  "dataDate": "2026-12-14",
+  "generatedAt": "2026-12-14T18:02:21+08:00",
   "market": {
-    "stance": "观望",
-    "note": "上涨 2923 只、下跌 2479 只，规则判断市场观望。",
-    "upCount": 2923,
-    "downCount": 2479,
-    "limitUp": 67,
-    "limitDown": 14,
-    "turnoverYi": 17228.0,
-    "marketSource": "rules"
+    "stance": "偏强",
+    "note": "上涨3743家、下跌1672家，涨停71家多于跌停20家，市场广度偏强。",
+    "upCount": 3743,
+    "downCount": 1672,
+    "limitUp": 71,
+    "limitDown": 20,
+    "turnoverYi": 14980.0,
+    "marketSource": "llm"
   },
   "stocks": [
     {
       "code": "002265",
       "name": "建设工业",
       "source": "watchlist",
-      "ruleScore": 15,
+      "ruleScore": 18,
       "ruleLevel": "偏弱",
       "ruleHistory": [
         {
@@ -36,11 +36,17 @@
           "code": "002265",
           "score": 15,
           "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-14",
+          "code": "002265",
+          "score": 18,
+          "grade": "偏弱"
         }
       ],
-      "modelLevel": null,
-      "confidence": null,
-      "summary": null,
+      "modelLevel": "偏弱",
+      "confidence": 3,
+      "summary": "微涨0.25%但规则评分仅18分，关注16.69支撑。",
       "support": 16.69,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
@@ -51,7 +57,7 @@
       "code": "002896",
       "name": "中大力德",
       "source": "watchlist",
-      "ruleScore": 44,
+      "ruleScore": 56,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -59,22 +65,28 @@
           "code": "002896",
           "score": 44,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-14",
+          "code": "002896",
+          "score": 56,
+          "grade": "观望"
         }
       ],
-      "modelLevel": null,
-      "confidence": null,
-      "summary": null,
+      "modelLevel": "观望",
+      "confidence": 3,
+      "summary": "上涨1.91%，关注能否突破59.79，下一道阻力为64.68。",
       "support": 47.51,
       "resistance": 64.68,
-      "breakoutBuy": 60.6,
-      "target": 65.45,
+      "breakoutBuy": 59.79,
+      "target": 64.68,
       "stopLoss": 46.08
     },
     {
       "code": "600489",
       "name": "中金黄金",
       "source": "watchlist",
-      "ruleScore": 55,
+      "ruleScore": 52,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -82,14 +94,20 @@
           "code": "600489",
           "score": 55,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-14",
+          "code": "600489",
+          "score": 52,
+          "grade": "观望"
         }
       ],
-      "modelLevel": null,
-      "confidence": null,
-      "summary": null,
+      "modelLevel": "观望",
+      "confidence": 3,
+      "summary": "上涨1.56%但规则评分为52分，关注19.68突破位。",
       "support": 16.15,
       "resistance": 25.32,
-      "breakoutBuy": 19.72,
+      "breakoutBuy": 19.68,
       "target": 25.32,
       "stopLoss": 15.67
     },
@@ -97,7 +115,7 @@
       "code": "600570",
       "name": "恒生电子",
       "source": "watchlist",
-      "ruleScore": 96,
+      "ruleScore": 91,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -105,11 +123,17 @@
           "code": "600570",
           "score": 96,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-14",
+          "code": "600570",
+          "score": 91,
+          "grade": "偏强"
         }
       ],
-      "modelLevel": null,
-      "confidence": null,
-      "summary": null,
+      "modelLevel": "偏强",
+      "confidence": 3,
+      "summary": "规则评分91分，但近期下跌3.14%，关注18.16支撑。",
       "support": 18.16,
       "resistance": 24.3,
       "breakoutBuy": 24.3,
@@ -119,28 +143,10 @@
   ],
   "picks": [
     {
-      "code": "601818",
-      "name": "光大银行",
-      "industry": "银行",
-      "score": 89,
-      "grade": "优秀",
-      "reasonTags": [
-        "估值低",
-        "成交活跃",
-        "交投活跃"
-      ],
-      "pattern": "多因子优选",
-      "refPrice": 3.16,
-      "support": 3.15,
-      "breakoutBuy": 3.3,
-      "target": 3.56,
-      "stopLoss": 3.06
-    },
-    {
-      "code": "600642",
-      "name": "申能股份",
-      "industry": "公用事业",
-      "score": 89,
+      "code": "601668",
+      "name": "中国建筑",
+      "industry": "建筑装饰",
+      "score": 90,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
@@ -148,17 +154,17 @@
         "交投活跃"
       ],
       "pattern": "突破前高",
-      "refPrice": 9.92,
-      "support": 9.14,
-      "breakoutBuy": 9.89,
-      "target": 10.68,
-      "stopLoss": 8.87
+      "refPrice": 4.84,
+      "support": 4.5,
+      "breakoutBuy": 4.76,
+      "target": 5.14,
+      "stopLoss": 4.37
     },
     {
-      "code": "600177",
-      "name": "雅戈尔",
-      "industry": "纺织服饰",
-      "score": 87,
+      "code": "601818",
+      "name": "光大银行",
+      "industry": "银行",
+      "score": 86,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
@@ -166,14 +172,46 @@
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 9.31,
-      "support": 8.36,
+      "refPrice": 3.25,
+      "support": 3.15,
+      "breakoutBuy": 3.3,
+      "target": 3.56,
+      "stopLoss": 3.06
+    },
+    {
+      "code": "600177",
+      "name": "雅戈尔",
+      "industry": "纺织服饰",
+      "score": 84,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "突破前高",
+      "refPrice": 9.8,
+      "support": 8.58,
       "breakoutBuy": 9.62,
       "target": 10.39,
-      "stopLoss": 8.11
+      "stopLoss": 8.32
     }
   ],
   "alertLevels": [
+    {
+      "code": "601668",
+      "type": "pullback",
+      "price": 4.5,
+      "direction": "down",
+      "text": "↓ 中国建筑 {price}，回到回踩买点 4.50 附近。"
+    },
+    {
+      "code": "601668",
+      "type": "breakout",
+      "price": 4.76,
+      "direction": "up",
+      "text": "↑ 中国建筑 {price}，涨过突破买点 4.76，开始走强。"
+    },
     {
       "code": "601818",
       "type": "pullback",
@@ -189,25 +227,11 @@
       "text": "↑ 光大银行 {price}，涨过突破买点 3.30，开始走强。"
     },
     {
-      "code": "600642",
-      "type": "pullback",
-      "price": 9.14,
-      "direction": "down",
-      "text": "↓ 申能股份 {price}，回到回踩买点 9.14 附近。"
-    },
-    {
-      "code": "600642",
-      "type": "breakout",
-      "price": 9.89,
-      "direction": "up",
-      "text": "↑ 申能股份 {price}，涨过突破买点 9.89，开始走强。"
-    },
-    {
       "code": "600177",
       "type": "pullback",
-      "price": 8.36,
+      "price": 8.58,
       "direction": "down",
-      "text": "↓ 雅戈尔 {price}，回到回踩买点 8.36 附近。"
+      "text": "↓ 雅戈尔 {price}，回到回踩买点 8.58 附近。"
     },
     {
       "code": "600177",
@@ -254,9 +278,9 @@
     {
       "code": "002896",
       "type": "target",
-      "price": 65.45,
+      "price": 64.68,
       "direction": "up",
-      "text": "↑ 中大力德 {price}，到达目标 65.45。"
+      "text": "↑ 中大力德 {price}，到达目标 64.68。"
     },
     {
       "code": "600489",
@@ -302,8 +326,8 @@
     }
   ],
   "scorecard": {
-    "total": 11,
-    "sampleDays": 3,
+    "total": 14,
+    "sampleDays": 4,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,
@@ -312,6 +336,5 @@
     "avgHs300Return20": null,
     "sampleNote": "样本还少，先别下结论"
   },
-  "llmAvailable": false,
-  "llmNote": "LLM skipped by --no-llm; rule-based fields only"
+  "llmAvailable": true
 }
