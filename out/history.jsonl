@@ -12,3 +12,6 @@
 {"date": "2026-12-14", "code": "601668", "name": "中国建筑", "industry": "建筑装饰", "score": 90, "ref_price": 4.84, "buy_point_pullback": 4.5, "buy_point_breakout": 4.76, "target": 5.14, "stop_loss": 4.37}
 {"date": "2026-12-14", "code": "601818", "name": "光大银行", "industry": "银行", "score": 86, "ref_price": 3.25, "buy_point_pullback": 3.15, "buy_point_breakout": 3.3, "target": 3.56, "stop_loss": 3.06}
 {"date": "2026-12-14", "code": "600177", "name": "雅戈尔", "industry": "纺织服饰", "score": 84, "ref_price": 9.8, "buy_point_pullback": 8.58, "buy_point_breakout": 9.62, "target": 10.39, "stop_loss": 8.32}
+{"date": "2026-12-15", "code": "601669", "name": "中国电建", "industry": "建筑装饰", "score": 87, "ref_price": 4.63, "buy_point_pullback": 4.22, "buy_point_breakout": 4.69, "target": 5.07, "stop_loss": 4.09}
+{"date": "2026-12-15", "code": "601318", "name": "中国平安", "industry": "非银金融", "score": 82, "ref_price": 53.4, "buy_point_pullback": 53.19, "buy_point_breakout": 56.57, "target": 61.1, "stop_loss": 51.59}
+{"date": "2026-12-15", "code": "600933", "name": "爱柯迪", "industry": "汽车", "score": 80, "ref_price": 17.59, "buy_point_pullback": 11.71, "buy_point_breakout": 17.46, "target": 18.86, "stop_loss": 11.36}
