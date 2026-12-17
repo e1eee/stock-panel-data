@@ -1,14 +1,14 @@
 {
-  "dataDate": "2026-12-16",
-  "generatedAt": "2026-12-16T16:31:36+08:00",
+  "dataDate": "2026-12-17",
+  "generatedAt": "2026-12-17T16:28:40+08:00",
   "market": {
-    "stance": "偏弱",
-    "note": "下跌家数约为上涨家数的2.6倍，市场整体偏弱。",
-    "upCount": 1513,
-    "downCount": 3943,
-    "limitUp": 47,
-    "limitDown": 37,
-    "turnoverYi": 14102.0,
+    "stance": "观望",
+    "note": "上涨家数略多，涨停70家、跌停23家，整体仍显分化。",
+    "upCount": 2725,
+    "downCount": 2615,
+    "limitUp": 70,
+    "limitDown": 23,
+    "turnoverYi": 13598.0,
     "marketSource": "llm"
   },
   "stocks": [
@@ -54,11 +54,17 @@
           "code": "002265",
           "score": 24,
           "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-17",
+          "code": "002265",
+          "score": 24,
+          "grade": "偏弱"
         }
       ],
       "modelLevel": "偏弱",
       "confidence": 3,
-      "summary": "评分24且下跌1.45%，关注16.69元支撑能否守住。",
+      "summary": "虽小涨0.26%，评分仅24，关注16.69支撑。",
       "support": 16.69,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
@@ -69,7 +75,7 @@
       "code": "002896",
       "name": "中大力德",
       "source": "watchlist",
-      "ruleScore": 80,
+      "ruleScore": 81,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -95,11 +101,17 @@
           "code": "002896",
           "score": 80,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-17",
+          "code": "002896",
+          "score": 81,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分80且上涨3.27%，关注能否突破59.79元，阻力在64.68元。",
+      "summary": "评分81，近期涨幅仅0.02%，关注能否突破59.79。",
       "support": 47.51,
       "resistance": 64.68,
       "breakoutBuy": 59.79,
@@ -136,22 +148,28 @@
           "code": "600489",
           "score": 54,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-17",
+          "code": "600489",
+          "score": 54,
+          "grade": "观望"
         }
       ],
       "modelLevel": "观望",
       "confidence": 3,
-      "summary": "虽上涨2.43%，但评分仅54，先观察能否突破19.68元。",
+      "summary": "近期上涨1.19%，但评分居中，关注19.68突破位。",
       "support": 16.15,
-      "resistance": 25.32,
+      "resistance": 25.2,
       "breakoutBuy": 19.68,
-      "target": 25.32,
+      "target": 25.2,
       "stopLoss": 15.67
     },
     {
       "code": "600570",
       "name": "恒生电子",
       "source": "watchlist",
-      "ruleScore": 72,
+      "ruleScore": 74,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -177,11 +195,17 @@
           "code": "600570",
           "score": 72,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-17",
+          "code": "600570",
+          "score": 74,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分72但仅上涨0.13%，关注能否突破24.30元阻力。",
+      "summary": "评分74，近期上涨0.66%，关注能否突破24.30阻力。",
       "support": 18.16,
       "resistance": 24.3,
       "breakoutBuy": 24.3,
@@ -191,102 +215,102 @@
   ],
   "picks": [
     {
-      "code": "601800",
-      "name": "中国交建",
-      "industry": "建筑装饰",
+      "code": "002142",
+      "name": "宁波银行",
+      "industry": "银行",
+      "score": 81,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "多因子优选",
+      "refPrice": 34.58,
+      "support": 33.88,
+      "breakoutBuy": 36.19,
+      "target": 39.09,
+      "stopLoss": 32.86
+    },
+    {
+      "code": "600335",
+      "name": "国机汽车",
+      "industry": "汽车",
       "score": 80,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
         "交投活跃",
-        "波动小"
+        "成交活跃"
       ],
-      "pattern": "多因子优选",
-      "refPrice": 6.4,
-      "support": 5.69,
-      "breakoutBuy": 6.74,
-      "target": 7.28,
-      "stopLoss": 5.52
+      "pattern": "突破前高",
+      "refPrice": 5.56,
+      "support": 4.49,
+      "breakoutBuy": 5.32,
+      "target": 5.75,
+      "stopLoss": 4.36
     },
     {
-      "code": "601665",
-      "name": "齐鲁银行",
-      "industry": "银行",
-      "score": 80,
-      "grade": "优秀",
-      "reasonTags": [
-        "估值低",
-        "成交活跃",
-        "交投活跃"
-      ],
-      "pattern": "多因子优选",
-      "refPrice": 6.84,
-      "support": 6.62,
-      "breakoutBuy": 7.07,
-      "target": 7.64,
-      "stopLoss": 6.42
-    },
-    {
-      "code": "601898",
-      "name": "中煤能源",
-      "industry": "煤炭",
+      "code": "002249",
+      "name": "大洋电机",
+      "industry": "电力设备",
       "score": 79,
       "grade": "优秀",
       "reasonTags": [
-        "估值低",
         "成交活跃",
+        "估值低",
         "交投活跃"
       ],
-      "pattern": "突破前高",
-      "refPrice": 14.1,
-      "support": 12.68,
-      "breakoutBuy": 14.0,
-      "target": 15.39,
-      "stopLoss": 12.3
+      "pattern": "多因子优选",
+      "refPrice": 6.99,
+      "support": 5.85,
+      "breakoutBuy": 7.0,
+      "target": 8.49,
+      "stopLoss": 5.67
     }
   ],
   "alertLevels": [
     {
-      "code": "601800",
+      "code": "002142",
       "type": "pullback",
-      "price": 5.69,
+      "price": 33.88,
       "direction": "down",
-      "text": "↓ 中国交建 {price}，回到回踩买点 5.69 附近。"
+      "text": "↓ 宁波银行 {price}，回到回踩买点 33.88 附近。"
     },
     {
-      "code": "601800",
+      "code": "002142",
       "type": "breakout",
-      "price": 6.74,
+      "price": 36.19,
       "direction": "up",
-      "text": "↑ 中国交建 {price}，涨过突破买点 6.74，开始走强。"
+      "text": "↑ 宁波银行 {price}，涨过突破买点 36.19，开始走强。"
     },
     {
-      "code": "601665",
+      "code": "600335",
       "type": "pullback",
-      "price": 6.62,
+      "price": 4.49,
       "direction": "down",
-      "text": "↓ 齐鲁银行 {price}，回到回踩买点 6.62 附近。"
+      "text": "↓ 国机汽车 {price}，回到回踩买点 4.49 附近。"
     },
     {
-      "code": "601665",
+      "code": "600335",
       "type": "breakout",
-      "price": 7.07,
+      "price": 5.32,
       "direction": "up",
-      "text": "↑ 齐鲁银行 {price}，涨过突破买点 7.07，开始走强。"
+      "text": "↑ 国机汽车 {price}，涨过突破买点 5.32，开始走强。"
     },
     {
-      "code": "601898",
+      "code": "002249",
       "type": "pullback",
-      "price": 12.68,
+      "price": 5.85,
       "direction": "down",
-      "text": "↓ 中煤能源 {price}，回到回踩买点 12.68 附近。"
+      "text": "↓ 大洋电机 {price}，回到回踩买点 5.85 附近。"
     },
     {
-      "code": "601898",
+      "code": "002249",
       "type": "breakout",
-      "price": 14.0,
+      "price": 7.0,
       "direction": "up",
-      "text": "↑ 中煤能源 {price}，涨过突破买点 14.00，开始走强。"
+      "text": "↑ 大洋电机 {price}，涨过突破买点 7.00，开始走强。"
     },
     {
       "code": "002265",
@@ -347,9 +371,9 @@
     {
       "code": "600489",
       "type": "target",
-      "price": 25.32,
+      "price": 25.2,
       "direction": "up",
-      "text": "↑ 中金黄金 {price}，到达目标 25.32。"
+      "text": "↑ 中金黄金 {price}，到达目标 25.20。"
     },
     {
       "code": "600570",
@@ -374,8 +398,8 @@
     }
   ],
   "scorecard": {
-    "total": 20,
-    "sampleDays": 6,
+    "total": 23,
+    "sampleDays": 7,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,
