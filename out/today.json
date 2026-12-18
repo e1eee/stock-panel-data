@@ -1,14 +1,14 @@
 {
-  "dataDate": "2026-12-17",
-  "generatedAt": "2026-12-17T16:28:40+08:00",
+  "dataDate": "2026-12-18",
+  "generatedAt": "2026-12-18T16:28:17+08:00",
   "market": {
-    "stance": "观望",
-    "note": "上涨家数略多，涨停70家、跌停23家，整体仍显分化。",
-    "upCount": 2725,
-    "downCount": 2615,
-    "limitUp": 70,
-    "limitDown": 23,
-    "turnoverYi": 13598.0,
+    "stance": "偏弱",
+    "note": "下跌3725家，逾上涨家数两倍，涨停多于跌停仍难改整体弱势。",
+    "upCount": 1631,
+    "downCount": 3725,
+    "limitUp": 57,
+    "limitDown": 25,
+    "turnoverYi": 13560.0,
     "marketSource": "llm"
   },
   "stocks": [
@@ -16,7 +16,7 @@
       "code": "002265",
       "name": "建设工业",
       "source": "watchlist",
-      "ruleScore": 24,
+      "ruleScore": 30,
       "ruleLevel": "偏弱",
       "ruleHistory": [
         {
@@ -60,11 +60,17 @@
           "code": "002265",
           "score": 24,
           "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-18",
+          "code": "002265",
+          "score": 30,
+          "grade": "偏弱"
         }
       ],
       "modelLevel": "偏弱",
       "confidence": 3,
-      "summary": "虽小涨0.26%，评分仅24，关注16.69支撑。",
+      "summary": "评分30且近期下跌1.2%，关注16.69支撑。",
       "support": 16.69,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
@@ -75,7 +81,7 @@
       "code": "002896",
       "name": "中大力德",
       "source": "watchlist",
-      "ruleScore": 81,
+      "ruleScore": 80,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -107,22 +113,28 @@
           "code": "002896",
           "score": 81,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-18",
+          "code": "002896",
+          "score": 80,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分81，近期涨幅仅0.02%，关注能否突破59.79。",
+      "summary": "评分80但近期回落2.26%，关注能否突破60.64及上方64.68阻力。",
       "support": 47.51,
       "resistance": 64.68,
-      "breakoutBuy": 59.79,
-      "target": 64.68,
+      "breakoutBuy": 60.64,
+      "target": 65.49,
       "stopLoss": 46.08
     },
     {
       "code": "600489",
       "name": "中金黄金",
       "source": "watchlist",
-      "ruleScore": 54,
+      "ruleScore": 58,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -154,16 +166,22 @@
           "code": "600489",
           "score": 54,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-18",
+          "code": "600489",
+          "score": 58,
+          "grade": "观望"
         }
       ],
       "modelLevel": "观望",
       "confidence": 3,
-      "summary": "近期上涨1.19%，但评分居中，关注19.68突破位。",
-      "support": 16.15,
-      "resistance": 25.2,
-      "breakoutBuy": 19.68,
-      "target": 25.2,
-      "stopLoss": 15.67
+      "summary": "评分58且近期下跌0.82%，关注19.75突破位。",
+      "support": 16.34,
+      "resistance": 24.56,
+      "breakoutBuy": 19.75,
+      "target": 24.56,
+      "stopLoss": 15.85
     },
     {
       "code": "600570",
@@ -201,11 +219,17 @@
           "code": "600570",
           "score": 74,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-18",
+          "code": "600570",
+          "score": 74,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分74，近期上涨0.66%，关注能否突破24.30阻力。",
+      "summary": "评分74且近期微涨0.13%，关注24.30阻力能否突破。",
       "support": 18.16,
       "resistance": 24.3,
       "breakoutBuy": 24.3,
@@ -215,9 +239,27 @@
   ],
   "picks": [
     {
-      "code": "002142",
-      "name": "宁波银行",
-      "industry": "银行",
+      "code": "002432",
+      "name": "九安医疗",
+      "industry": "医药生物",
+      "score": 81,
+      "grade": "优秀",
+      "reasonTags": [
+        "估值低",
+        "成交活跃",
+        "交投活跃"
+      ],
+      "pattern": "突破前高",
+      "refPrice": 63.5,
+      "support": 44.82,
+      "breakoutBuy": 62.6,
+      "target": 67.61,
+      "stopLoss": 43.48
+    },
+    {
+      "code": "600583",
+      "name": "海油工程",
+      "industry": "石油石化",
       "score": 81,
       "grade": "优秀",
       "reasonTags": [
@@ -226,91 +268,73 @@
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 34.58,
-      "support": 33.88,
-      "breakoutBuy": 36.19,
-      "target": 39.09,
-      "stopLoss": 32.86
+      "refPrice": 7.39,
+      "support": 5.95,
+      "breakoutBuy": 7.51,
+      "target": 8.11,
+      "stopLoss": 5.77
     },
     {
-      "code": "600335",
-      "name": "国机汽车",
-      "industry": "汽车",
-      "score": 80,
+      "code": "600919",
+      "name": "江苏银行",
+      "industry": "银行",
+      "score": 81,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
-        "交投活跃",
-        "成交活跃"
-      ],
-      "pattern": "突破前高",
-      "refPrice": 5.56,
-      "support": 4.49,
-      "breakoutBuy": 5.32,
-      "target": 5.75,
-      "stopLoss": 4.36
-    },
-    {
-      "code": "002249",
-      "name": "大洋电机",
-      "industry": "电力设备",
-      "score": 79,
-      "grade": "优秀",
-      "reasonTags": [
         "成交活跃",
-        "估值低",
-        "交投活跃"
+        "波动小"
       ],
       "pattern": "多因子优选",
-      "refPrice": 6.99,
-      "support": 5.85,
-      "breakoutBuy": 7.0,
-      "target": 8.49,
-      "stopLoss": 5.67
+      "refPrice": 13.4,
+      "support": 13.23,
+      "breakoutBuy": 13.83,
+      "target": 14.94,
+      "stopLoss": 12.83
     }
   ],
   "alertLevels": [
     {
-      "code": "002142",
+      "code": "002432",
       "type": "pullback",
-      "price": 33.88,
+      "price": 44.82,
       "direction": "down",
-      "text": "↓ 宁波银行 {price}，回到回踩买点 33.88 附近。"
+      "text": "↓ 九安医疗 {price}，回到回踩买点 44.82 附近。"
     },
     {
-      "code": "002142",
+      "code": "002432",
       "type": "breakout",
-      "price": 36.19,
+      "price": 62.6,
       "direction": "up",
-      "text": "↑ 宁波银行 {price}，涨过突破买点 36.19，开始走强。"
+      "text": "↑ 九安医疗 {price}，涨过突破买点 62.60，开始走强。"
     },
     {
-      "code": "600335",
+      "code": "600583",
       "type": "pullback",
-      "price": 4.49,
+      "price": 5.95,
       "direction": "down",
-      "text": "↓ 国机汽车 {price}，回到回踩买点 4.49 附近。"
+      "text": "↓ 海油工程 {price}，回到回踩买点 5.95 附近。"
     },
     {
-      "code": "600335",
+      "code": "600583",
       "type": "breakout",
-      "price": 5.32,
+      "price": 7.51,
       "direction": "up",
-      "text": "↑ 国机汽车 {price}，涨过突破买点 5.32，开始走强。"
+      "text": "↑ 海油工程 {price}，涨过突破买点 7.51，开始走强。"
     },
     {
-      "code": "002249",
+      "code": "600919",
       "type": "pullback",
-      "price": 5.85,
+      "price": 13.23,
       "direction": "down",
-      "text": "↓ 大洋电机 {price}，回到回踩买点 5.85 附近。"
+      "text": "↓ 江苏银行 {price}，回到回踩买点 13.23 附近。"
     },
     {
-      "code": "002249",
+      "code": "600919",
       "type": "breakout",
-      "price": 7.0,
+      "price": 13.83,
       "direction": "up",
-      "text": "↑ 大洋电机 {price}，涨过突破买点 7.00，开始走强。"
+      "text": "↑ 江苏银行 {price}，涨过突破买点 13.83，开始走强。"
     },
     {
       "code": "002265",
@@ -350,30 +374,30 @@
     {
       "code": "002896",
       "type": "target",
-      "price": 64.68,
+      "price": 65.49,
       "direction": "up",
-      "text": "↑ 中大力德 {price}，到达目标 64.68。"
+      "text": "↑ 中大力德 {price}，到达目标 65.49。"
     },
     {
       "code": "600489",
       "type": "support",
-      "price": 16.15,
+      "price": 16.34,
       "direction": "down",
-      "text": "⚠ 中金黄金 {price}，跌破支撑 16.15。"
+      "text": "⚠ 中金黄金 {price}，跌破支撑 16.34。"
     },
     {
       "code": "600489",
       "type": "stopLoss",
-      "price": 15.67,
+      "price": 15.85,
       "direction": "down",
-      "text": "⚠ 中金黄金 {price}，跌破止损 15.67。"
+      "text": "⚠ 中金黄金 {price}，跌破止损 15.85。"
     },
     {
       "code": "600489",
       "type": "target",
-      "price": 25.2,
+      "price": 24.56,
       "direction": "up",
-      "text": "↑ 中金黄金 {price}，到达目标 25.20。"
+      "text": "↑ 中金黄金 {price}，到达目标 24.56。"
     },
     {
       "code": "600570",
@@ -398,8 +422,8 @@
     }
   ],
   "scorecard": {
-    "total": 23,
-    "sampleDays": 7,
+    "total": 26,
+    "sampleDays": 8,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,

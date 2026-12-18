@@ -21,3 +21,6 @@
 {"date": "2026-12-17", "code": "002142", "name": "宁波银行", "industry": "银行", "score": 81, "ref_price": 34.58, "buy_point_pullback": 33.88, "buy_point_breakout": 36.19, "target": 39.09, "stop_loss": 32.86}
 {"date": "2026-12-17", "code": "600335", "name": "国机汽车", "industry": "汽车", "score": 80, "ref_price": 5.56, "buy_point_pullback": 4.49, "buy_point_breakout": 5.32, "target": 5.75, "stop_loss": 4.36}
 {"date": "2026-12-17", "code": "002249", "name": "大洋电机", "industry": "电力设备", "score": 79, "ref_price": 6.99, "buy_point_pullback": 5.85, "buy_point_breakout": 7.0, "target": 8.49, "stop_loss": 5.67}
+{"date": "2026-12-18", "code": "002432", "name": "九安医疗", "industry": "医药生物", "score": 81, "ref_price": 63.5, "buy_point_pullback": 44.82, "buy_point_breakout": 62.6, "target": 67.61, "stop_loss": 43.48}
+{"date": "2026-12-18", "code": "600583", "name": "海油工程", "industry": "石油石化", "score": 81, "ref_price": 7.39, "buy_point_pullback": 5.95, "buy_point_breakout": 7.51, "target": 8.11, "stop_loss": 5.77}
+{"date": "2026-12-18", "code": "600919", "name": "江苏银行", "industry": "银行", "score": 81, "ref_price": 13.4, "buy_point_pullback": 13.23, "buy_point_breakout": 13.83, "target": 14.94, "stop_loss": 12.83}
