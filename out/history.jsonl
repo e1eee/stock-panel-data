@@ -24,3 +24,6 @@
 {"date": "2026-12-18", "code": "002432", "name": "九安医疗", "industry": "医药生物", "score": 81, "ref_price": 63.5, "buy_point_pullback": 44.82, "buy_point_breakout": 62.6, "target": 67.61, "stop_loss": 43.48}
 {"date": "2026-12-18", "code": "600583", "name": "海油工程", "industry": "石油石化", "score": 81, "ref_price": 7.39, "buy_point_pullback": 5.95, "buy_point_breakout": 7.51, "target": 8.11, "stop_loss": 5.77}
 {"date": "2026-12-18", "code": "600919", "name": "江苏银行", "industry": "银行", "score": 81, "ref_price": 13.4, "buy_point_pullback": 13.23, "buy_point_breakout": 13.83, "target": 14.94, "stop_loss": 12.83}
+{"date": "2026-12-21", "code": "601668", "name": "中国建筑", "industry": "建筑装饰", "score": 83, "ref_price": 4.67, "buy_point_pullback": 4.5, "buy_point_breakout": 4.9, "target": 5.29, "stop_loss": 4.37}
+{"date": "2026-12-21", "code": "600919", "name": "江苏银行", "industry": "银行", "score": 80, "ref_price": 13.19, "buy_point_pullback": 13.15, "buy_point_breakout": 13.83, "target": 14.94, "stop_loss": 12.76}
+{"date": "2026-12-21", "code": "600428", "name": "中远海特", "industry": "交通运输", "score": 78, "ref_price": 12.62, "buy_point_pullback": 10.72, "buy_point_breakout": 12.7, "target": 13.72, "stop_loss": 10.4}

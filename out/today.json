@@ -1,14 +1,14 @@
 {
-  "dataDate": "2026-12-18",
-  "generatedAt": "2026-12-18T16:28:17+08:00",
+  "dataDate": "2026-12-21",
+  "generatedAt": "2026-12-21T16:44:02+08:00",
   "market": {
-    "stance": "偏弱",
-    "note": "下跌3725家，逾上涨家数两倍，涨停多于跌停仍难改整体弱势。",
-    "upCount": 1631,
-    "downCount": 3725,
-    "limitUp": 57,
-    "limitDown": 25,
-    "turnoverYi": 13560.0,
+    "stance": "偏强",
+    "note": "4713家上涨、777家下跌，涨停显著多于跌停，市场情绪偏强。",
+    "upCount": 4713,
+    "downCount": 777,
+    "limitUp": 146,
+    "limitDown": 17,
+    "turnoverYi": 13681.0,
     "marketSource": "llm"
   },
   "stocks": [
@@ -16,8 +16,8 @@
       "code": "002265",
       "name": "建设工业",
       "source": "watchlist",
-      "ruleScore": 30,
-      "ruleLevel": "偏弱",
+      "ruleScore": 53,
+      "ruleLevel": "观望",
       "ruleHistory": [
         {
           "date": "2026-12-09",
@@ -66,16 +66,22 @@
           "code": "002265",
           "score": 30,
           "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-21",
+          "code": "002265",
+          "score": 53,
+          "grade": "观望"
         }
       ],
-      "modelLevel": "偏弱",
+      "modelLevel": "观望",
       "confidence": 3,
-      "summary": "评分30且近期下跌1.2%，关注16.69支撑。",
-      "support": 16.69,
+      "summary": "近期上涨6.15%，但评分仅53，关注能否突破23.91。",
+      "support": 17.65,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
       "target": 25.82,
-      "stopLoss": 16.19
+      "stopLoss": 17.12
     },
     {
       "code": "002896",
@@ -119,22 +125,28 @@
           "code": "002896",
           "score": 80,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-21",
+          "code": "002896",
+          "score": 80,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分80但近期回落2.26%，关注能否突破60.64及上方64.68阻力。",
-      "support": 47.51,
+      "summary": "评分80，近期上涨3.66%，关注61.00触发位及64.68阻力。",
+      "support": 49.34,
       "resistance": 64.68,
-      "breakoutBuy": 60.64,
-      "target": 65.49,
-      "stopLoss": 46.08
+      "breakoutBuy": 61.0,
+      "target": 65.88,
+      "stopLoss": 47.86
     },
     {
       "code": "600489",
       "name": "中金黄金",
       "source": "watchlist",
-      "ruleScore": 58,
+      "ruleScore": 59,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -172,22 +184,28 @@
           "code": "600489",
           "score": 58,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-21",
+          "code": "600489",
+          "score": 59,
+          "grade": "观望"
         }
       ],
       "modelLevel": "观望",
       "confidence": 3,
-      "summary": "评分58且近期下跌0.82%，关注19.75突破位。",
+      "summary": "近期下跌0.62%，评分59，关注16.34支撑及19.75触发位。",
       "support": 16.34,
-      "resistance": 24.56,
+      "resistance": 24.09,
       "breakoutBuy": 19.75,
-      "target": 24.56,
+      "target": 24.09,
       "stopLoss": 15.85
     },
     {
       "code": "600570",
       "name": "恒生电子",
       "source": "watchlist",
-      "ruleScore": 74,
+      "ruleScore": 96,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -225,13 +243,19 @@
           "code": "600570",
           "score": 74,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-21",
+          "code": "600570",
+          "score": 96,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分74且近期微涨0.13%，关注24.30阻力能否突破。",
+      "summary": "评分96，近期上涨5.49%，关注能否突破24.30至24.40区间。",
       "support": 18.16,
-      "resistance": 24.3,
+      "resistance": 24.4,
       "breakoutBuy": 24.3,
       "target": 26.24,
       "stopLoss": 17.62
@@ -239,28 +263,10 @@
   ],
   "picks": [
     {
-      "code": "002432",
-      "name": "九安医疗",
-      "industry": "医药生物",
-      "score": 81,
-      "grade": "优秀",
-      "reasonTags": [
-        "估值低",
-        "成交活跃",
-        "交投活跃"
-      ],
-      "pattern": "突破前高",
-      "refPrice": 63.5,
-      "support": 44.82,
-      "breakoutBuy": 62.6,
-      "target": 67.61,
-      "stopLoss": 43.48
-    },
-    {
-      "code": "600583",
-      "name": "海油工程",
-      "industry": "石油石化",
-      "score": 81,
+      "code": "601668",
+      "name": "中国建筑",
+      "industry": "建筑装饰",
+      "score": 83,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
@@ -268,17 +274,17 @@
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 7.39,
-      "support": 5.95,
-      "breakoutBuy": 7.51,
-      "target": 8.11,
-      "stopLoss": 5.77
+      "refPrice": 4.67,
+      "support": 4.5,
+      "breakoutBuy": 4.9,
+      "target": 5.29,
+      "stopLoss": 4.37
     },
     {
       "code": "600919",
       "name": "江苏银行",
       "industry": "银行",
-      "score": 81,
+      "score": 80,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
@@ -286,48 +292,52 @@
         "波动小"
       ],
       "pattern": "多因子优选",
-      "refPrice": 13.4,
-      "support": 13.23,
+      "refPrice": 13.19,
+      "support": 13.15,
       "breakoutBuy": 13.83,
       "target": 14.94,
-      "stopLoss": 12.83
+      "stopLoss": 12.76
+    },
+    {
+      "code": "600428",
+      "name": "中远海特",
+      "industry": "交通运输",
+      "score": 78,
+      "grade": "优秀",
+      "reasonTags": [
+        "成交活跃",
+        "交投活跃",
+        "估值低"
+      ],
+      "pattern": "多因子优选",
+      "refPrice": 12.62,
+      "support": 10.72,
+      "breakoutBuy": 12.7,
+      "target": 13.72,
+      "stopLoss": 10.4
     }
   ],
   "alertLevels": [
     {
-      "code": "002432",
+      "code": "601668",
       "type": "pullback",
-      "price": 44.82,
+      "price": 4.5,
       "direction": "down",
-      "text": "↓ 九安医疗 {price}，回到回踩买点 44.82 附近。"
+      "text": "↓ 中国建筑 {price}，回到回踩买点 4.50 附近。"
     },
     {
-      "code": "002432",
+      "code": "601668",
       "type": "breakout",
-      "price": 62.6,
+      "price": 4.9,
       "direction": "up",
-      "text": "↑ 九安医疗 {price}，涨过突破买点 62.60，开始走强。"
-    },
-    {
-      "code": "600583",
-      "type": "pullback",
-      "price": 5.95,
-      "direction": "down",
-      "text": "↓ 海油工程 {price}，回到回踩买点 5.95 附近。"
-    },
-    {
-      "code": "600583",
-      "type": "breakout",
-      "price": 7.51,
-      "direction": "up",
-      "text": "↑ 海油工程 {price}，涨过突破买点 7.51，开始走强。"
+      "text": "↑ 中国建筑 {price}，涨过突破买点 4.90，开始走强。"
     },
     {
       "code": "600919",
       "type": "pullback",
-      "price": 13.23,
+      "price": 13.15,
       "direction": "down",
-      "text": "↓ 江苏银行 {price}，回到回踩买点 13.23 附近。"
+      "text": "↓ 江苏银行 {price}，回到回踩买点 13.15 附近。"
     },
     {
       "code": "600919",
@@ -337,18 +347,32 @@
       "text": "↑ 江苏银行 {price}，涨过突破买点 13.83，开始走强。"
     },
     {
+      "code": "600428",
+      "type": "pullback",
+      "price": 10.72,
+      "direction": "down",
+      "text": "↓ 中远海特 {price}，回到回踩买点 10.72 附近。"
+    },
+    {
+      "code": "600428",
+      "type": "breakout",
+      "price": 12.7,
+      "direction": "up",
+      "text": "↑ 中远海特 {price}，涨过突破买点 12.70，开始走强。"
+    },
+    {
       "code": "002265",
       "type": "support",
-      "price": 16.69,
+      "price": 17.65,
       "direction": "down",
-      "text": "⚠ 建设工业 {price}，跌破支撑 16.69。"
+      "text": "⚠ 建设工业 {price}，跌破支撑 17.65。"
     },
     {
       "code": "002265",
       "type": "stopLoss",
-      "price": 16.19,
+      "price": 17.12,
       "direction": "down",
-      "text": "⚠ 建设工业 {price}，跌破止损 16.19。"
+      "text": "⚠ 建设工业 {price}，跌破止损 17.12。"
     },
     {
       "code": "002265",
@@ -360,23 +384,23 @@
     {
       "code": "002896",
       "type": "support",
-      "price": 47.51,
+      "price": 49.34,
       "direction": "down",
-      "text": "⚠ 中大力德 {price}，跌破支撑 47.51。"
+      "text": "⚠ 中大力德 {price}，跌破支撑 49.34。"
     },
     {
       "code": "002896",
       "type": "stopLoss",
-      "price": 46.08,
+      "price": 47.86,
       "direction": "down",
-      "text": "⚠ 中大力德 {price}，跌破止损 46.08。"
+      "text": "⚠ 中大力德 {price}，跌破止损 47.86。"
     },
     {
       "code": "002896",
       "type": "target",
-      "price": 65.49,
+      "price": 65.88,
       "direction": "up",
-      "text": "↑ 中大力德 {price}，到达目标 65.49。"
+      "text": "↑ 中大力德 {price}，到达目标 65.88。"
     },
     {
       "code": "600489",
@@ -395,9 +419,9 @@
     {
       "code": "600489",
       "type": "target",
-      "price": 24.56,
+      "price": 24.09,
       "direction": "up",
-      "text": "↑ 中金黄金 {price}，到达目标 24.56。"
+      "text": "↑ 中金黄金 {price}，到达目标 24.09。"
     },
     {
       "code": "600570",
@@ -422,8 +446,8 @@
     }
   ],
   "scorecard": {
-    "total": 26,
-    "sampleDays": 8,
+    "total": 29,
+    "sampleDays": 9,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,
