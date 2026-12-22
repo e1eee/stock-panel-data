@@ -1,14 +1,14 @@
 {
-  "dataDate": "2026-12-21",
-  "generatedAt": "2026-12-21T16:44:02+08:00",
+  "dataDate": "2026-12-22",
+  "generatedAt": "2026-12-22T16:32:06+08:00",
   "market": {
-    "stance": "偏强",
-    "note": "4713家上涨、777家下跌，涨停显著多于跌停，市场情绪偏强。",
-    "upCount": 4713,
-    "downCount": 777,
-    "limitUp": 146,
-    "limitDown": 17,
-    "turnoverYi": 13681.0,
+    "stance": "偏弱",
+    "note": "下跌家数约为上涨家数的4倍，市场整体偏弱。",
+    "upCount": 1080,
+    "downCount": 4404,
+    "limitUp": 43,
+    "limitDown": 40,
+    "turnoverYi": 14428.0,
     "marketSource": "llm"
   },
   "stocks": [
@@ -16,8 +16,8 @@
       "code": "002265",
       "name": "建设工业",
       "source": "watchlist",
-      "ruleScore": 53,
-      "ruleLevel": "观望",
+      "ruleScore": 33,
+      "ruleLevel": "偏弱",
       "ruleHistory": [
         {
           "date": "2026-12-09",
@@ -72,11 +72,17 @@
           "code": "002265",
           "score": 53,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-22",
+          "code": "002265",
+          "score": 33,
+          "grade": "偏弱"
         }
       ],
-      "modelLevel": "观望",
+      "modelLevel": "偏弱",
       "confidence": 3,
-      "summary": "近期上涨6.15%，但评分仅53，关注能否突破23.91。",
+      "summary": "评分33且近期下跌3%，关注17.65元支撑能否守住。",
       "support": 17.65,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
@@ -87,7 +93,7 @@
       "code": "002896",
       "name": "中大力德",
       "source": "watchlist",
-      "ruleScore": 80,
+      "ruleScore": 81,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -131,11 +137,17 @@
           "code": "002896",
           "score": 80,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-22",
+          "code": "002896",
+          "score": 81,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分80，近期上涨3.66%，关注61.00触发位及64.68阻力。",
+      "summary": "评分81且近期上涨2.32%，关注能否突破61.00元触发位。",
       "support": 49.34,
       "resistance": 64.68,
       "breakoutBuy": 61.0,
@@ -146,7 +158,7 @@
       "code": "600489",
       "name": "中金黄金",
       "source": "watchlist",
-      "ruleScore": 59,
+      "ruleScore": 55,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -190,22 +202,28 @@
           "code": "600489",
           "score": 59,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-22",
+          "code": "600489",
+          "score": 55,
+          "grade": "观望"
         }
       ],
       "modelLevel": "观望",
       "confidence": 3,
-      "summary": "近期下跌0.62%，评分59，关注16.34支撑及19.75触发位。",
+      "summary": "评分55且近期小跌0.52%，关注能否突破19.75元触发位。",
       "support": 16.34,
-      "resistance": 24.09,
+      "resistance": 23.8,
       "breakoutBuy": 19.75,
-      "target": 24.09,
+      "target": 23.8,
       "stopLoss": 15.85
     },
     {
       "code": "600570",
       "name": "恒生电子",
       "source": "watchlist",
-      "ruleScore": 96,
+      "ruleScore": 86,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -249,24 +267,30 @@
           "code": "600570",
           "score": 96,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-22",
+          "code": "600570",
+          "score": 86,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分96，近期上涨5.49%，关注能否突破24.30至24.40区间。",
+      "summary": "评分86但近期回落0.50%，关注24.40元阻力能否突破。",
       "support": 18.16,
       "resistance": 24.4,
-      "breakoutBuy": 24.3,
-      "target": 26.24,
+      "breakoutBuy": 24.4,
+      "target": 26.35,
       "stopLoss": 17.62
     }
   ],
   "picks": [
     {
-      "code": "601668",
-      "name": "中国建筑",
-      "industry": "建筑装饰",
-      "score": 83,
+      "code": "600016",
+      "name": "民生银行",
+      "industry": "银行",
+      "score": 82,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
@@ -274,91 +298,91 @@
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 4.67,
-      "support": 4.5,
-      "breakoutBuy": 4.9,
-      "target": 5.29,
-      "stopLoss": 4.37
+      "refPrice": 3.48,
+      "support": 3.4,
+      "breakoutBuy": 3.56,
+      "target": 3.84,
+      "stopLoss": 3.3
     },
     {
-      "code": "600919",
-      "name": "江苏银行",
-      "industry": "银行",
+      "code": "601919",
+      "name": "中远海控",
+      "industry": "交通运输",
       "score": 80,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
         "成交活跃",
-        "波动小"
+        "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 13.19,
-      "support": 13.15,
-      "breakoutBuy": 13.83,
-      "target": 14.94,
-      "stopLoss": 12.76
+      "refPrice": 18.04,
+      "support": 17.12,
+      "breakoutBuy": 18.34,
+      "target": 19.81,
+      "stopLoss": 16.61
     },
     {
-      "code": "600428",
-      "name": "中远海特",
-      "industry": "交通运输",
-      "score": 78,
+      "code": "000568",
+      "name": "泸州老窖",
+      "industry": "食品饮料",
+      "score": 79,
       "grade": "优秀",
       "reasonTags": [
         "成交活跃",
-        "交投活跃",
-        "估值低"
+        "估值低",
+        "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 12.62,
-      "support": 10.72,
-      "breakoutBuy": 12.7,
-      "target": 13.72,
-      "stopLoss": 10.4
+      "refPrice": 90.5,
+      "support": 77.03,
+      "breakoutBuy": 93.39,
+      "target": 100.86,
+      "stopLoss": 74.72
     }
   ],
   "alertLevels": [
     {
-      "code": "601668",
+      "code": "600016",
       "type": "pullback",
-      "price": 4.5,
+      "price": 3.4,
       "direction": "down",
-      "text": "↓ 中国建筑 {price}，回到回踩买点 4.50 附近。"
+      "text": "↓ 民生银行 {price}，回到回踩买点 3.40 附近。"
     },
     {
-      "code": "601668",
+      "code": "600016",
       "type": "breakout",
-      "price": 4.9,
+      "price": 3.56,
       "direction": "up",
-      "text": "↑ 中国建筑 {price}，涨过突破买点 4.90，开始走强。"
+      "text": "↑ 民生银行 {price}，涨过突破买点 3.56，开始走强。"
     },
     {
-      "code": "600919",
+      "code": "601919",
       "type": "pullback",
-      "price": 13.15,
+      "price": 17.12,
       "direction": "down",
-      "text": "↓ 江苏银行 {price}，回到回踩买点 13.15 附近。"
+      "text": "↓ 中远海控 {price}，回到回踩买点 17.12 附近。"
     },
     {
-      "code": "600919",
+      "code": "601919",
       "type": "breakout",
-      "price": 13.83,
+      "price": 18.34,
       "direction": "up",
-      "text": "↑ 江苏银行 {price}，涨过突破买点 13.83，开始走强。"
+      "text": "↑ 中远海控 {price}，涨过突破买点 18.34，开始走强。"
     },
     {
-      "code": "600428",
+      "code": "000568",
       "type": "pullback",
-      "price": 10.72,
+      "price": 77.03,
       "direction": "down",
-      "text": "↓ 中远海特 {price}，回到回踩买点 10.72 附近。"
+      "text": "↓ 泸州老窖 {price}，回到回踩买点 77.03 附近。"
     },
     {
-      "code": "600428",
+      "code": "000568",
       "type": "breakout",
-      "price": 12.7,
+      "price": 93.39,
       "direction": "up",
-      "text": "↑ 中远海特 {price}，涨过突破买点 12.70，开始走强。"
+      "text": "↑ 泸州老窖 {price}，涨过突破买点 93.39，开始走强。"
     },
     {
       "code": "002265",
@@ -419,9 +443,9 @@
     {
       "code": "600489",
       "type": "target",
-      "price": 24.09,
+      "price": 23.8,
       "direction": "up",
-      "text": "↑ 中金黄金 {price}，到达目标 24.09。"
+      "text": "↑ 中金黄金 {price}，到达目标 23.80。"
     },
     {
       "code": "600570",
@@ -440,14 +464,14 @@
     {
       "code": "600570",
       "type": "target",
-      "price": 26.24,
+      "price": 26.35,
       "direction": "up",
-      "text": "↑ 恒生电子 {price}，到达目标 26.24。"
+      "text": "↑ 恒生电子 {price}，到达目标 26.35。"
     }
   ],
   "scorecard": {
-    "total": 29,
-    "sampleDays": 9,
+    "total": 32,
+    "sampleDays": 10,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,
