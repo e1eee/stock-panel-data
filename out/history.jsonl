@@ -30,3 +30,6 @@
 {"date": "2026-12-22", "code": "600016", "name": "民生银行", "industry": "银行", "score": 82, "ref_price": 3.48, "buy_point_pullback": 3.4, "buy_point_breakout": 3.56, "target": 3.84, "stop_loss": 3.3}
 {"date": "2026-12-22", "code": "601919", "name": "中远海控", "industry": "交通运输", "score": 80, "ref_price": 18.04, "buy_point_pullback": 17.12, "buy_point_breakout": 18.34, "target": 19.81, "stop_loss": 16.61}
 {"date": "2026-12-22", "code": "000568", "name": "泸州老窖", "industry": "食品饮料", "score": 79, "ref_price": 90.5, "buy_point_pullback": 77.03, "buy_point_breakout": 93.39, "target": 100.86, "stop_loss": 74.72}
+{"date": "2026-12-23", "code": "600704", "name": "物产中大", "industry": "交通运输", "score": 85, "ref_price": 5.33, "buy_point_pullback": 4.79, "buy_point_breakout": 5.26, "target": 5.68, "stop_loss": 4.65}
+{"date": "2026-12-23", "code": "600036", "name": "招商银行", "industry": "银行", "score": 84, "ref_price": 43.92, "buy_point_pullback": 41.43, "buy_point_breakout": 43.62, "target": 47.11, "stop_loss": 40.19}
+{"date": "2026-12-23", "code": "601318", "name": "中国平安", "industry": "非银金融", "score": 80, "ref_price": 54.9, "buy_point_pullback": 52.96, "buy_point_breakout": 56.57, "target": 61.1, "stop_loss": 51.37}
