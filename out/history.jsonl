@@ -33,3 +33,6 @@
 {"date": "2026-12-23", "code": "600704", "name": "物产中大", "industry": "交通运输", "score": 85, "ref_price": 5.33, "buy_point_pullback": 4.79, "buy_point_breakout": 5.26, "target": 5.68, "stop_loss": 4.65}
 {"date": "2026-12-23", "code": "600036", "name": "招商银行", "industry": "银行", "score": 84, "ref_price": 43.92, "buy_point_pullback": 41.43, "buy_point_breakout": 43.62, "target": 47.11, "stop_loss": 40.19}
 {"date": "2026-12-23", "code": "601318", "name": "中国平安", "industry": "非银金融", "score": 80, "ref_price": 54.9, "buy_point_pullback": 52.96, "buy_point_breakout": 56.57, "target": 61.1, "stop_loss": 51.37}
+{"date": "2026-12-24", "code": "002078", "name": "太阳纸业", "industry": "轻工制造", "score": 84, "ref_price": 14.76, "buy_point_pullback": 13.21, "buy_point_breakout": 14.57, "target": 15.74, "stop_loss": 12.81}
+{"date": "2026-12-24", "code": "600761", "name": "安徽合力", "industry": "机械设备", "score": 84, "ref_price": 16.94, "buy_point_pullback": 13.82, "buy_point_breakout": 16.39, "target": 17.7, "stop_loss": 13.41}
+{"date": "2026-12-24", "code": "600352", "name": "浙江龙盛", "industry": "基础化工", "score": 80, "ref_price": 11.86, "buy_point_pullback": 10.36, "buy_point_breakout": 12.0, "target": 12.96, "stop_loss": 10.05}

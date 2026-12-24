@@ -1,14 +1,14 @@
 {
-  "dataDate": "2026-12-23",
-  "generatedAt": "2026-12-23T16:33:31+08:00",
+  "dataDate": "2026-12-24",
+  "generatedAt": "2026-12-24T16:35:39+08:00",
   "market": {
-    "stance": "偏弱",
-    "note": "4814只下跌、717只上涨，跌多涨少，成交额13186亿元。",
-    "upCount": 717,
-    "downCount": 4814,
-    "limitUp": 39,
-    "limitDown": 37,
-    "turnoverYi": 13186.0,
+    "stance": "偏强",
+    "note": "上涨家数比下跌多561家，涨停96家、跌停28家，市场广度偏强。",
+    "upCount": 2943,
+    "downCount": 2382,
+    "limitUp": 96,
+    "limitDown": 28,
+    "turnoverYi": 12055.0,
     "marketSource": "llm"
   },
   "stocks": [
@@ -16,15 +16,9 @@
       "code": "002265",
       "name": "建设工业",
       "source": "watchlist",
-      "ruleScore": 32,
+      "ruleScore": 31,
       "ruleLevel": "偏弱",
       "ruleHistory": [
-        {
-          "date": "2026-12-09",
-          "code": "002265",
-          "score": 40,
-          "grade": "观望"
-        },
         {
           "date": "2026-12-10",
           "code": "002265",
@@ -84,22 +78,28 @@
           "code": "002265",
           "score": 32,
           "grade": "偏弱"
+        },
+        {
+          "date": "2026-12-24",
+          "code": "002265",
+          "score": 31,
+          "grade": "偏弱"
         }
       ],
       "modelLevel": "偏弱",
       "confidence": 3,
-      "summary": "评分32分且近期下跌1.65%，留意17.65元支撑。",
-      "support": 17.65,
+      "summary": "近期仅涨0.21%，规则评分31分，关注18.10元支撑能否守住。",
+      "support": 18.1,
       "resistance": 23.91,
       "breakoutBuy": 23.91,
       "target": 25.82,
-      "stopLoss": 17.12
+      "stopLoss": 17.56
     },
     {
       "code": "002896",
       "name": "中大力德",
       "source": "watchlist",
-      "ruleScore": 82,
+      "ruleScore": 95,
       "ruleLevel": "偏强",
       "ruleHistory": [
         {
@@ -155,22 +155,28 @@
           "code": "002896",
           "score": 82,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-24",
+          "code": "002896",
+          "score": 95,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分82分，虽近期下跌1.30%，仍可关注62.75元突破信号。",
-      "support": 49.34,
+      "summary": "近期上涨5.49%，若站稳62.75元突破位，下一道阻力在64.68元。",
+      "support": 49.65,
       "resistance": 64.68,
       "breakoutBuy": 62.75,
       "target": 67.77,
-      "stopLoss": 47.86
+      "stopLoss": 48.16
     },
     {
       "code": "600489",
       "name": "中金黄金",
       "source": "watchlist",
-      "ruleScore": 52,
+      "ruleScore": 54,
       "ruleLevel": "观望",
       "ruleHistory": [
         {
@@ -226,16 +232,22 @@
           "code": "600489",
           "score": 52,
           "grade": "观望"
+        },
+        {
+          "date": "2026-12-24",
+          "code": "600489",
+          "score": 54,
+          "grade": "观望"
         }
       ],
       "modelLevel": "观望",
       "confidence": 3,
-      "summary": "评分52分且近期小幅下跌，关注16.75元支撑和19.75元突破位。",
-      "support": 16.75,
-      "resistance": 23.7,
+      "summary": "近期上涨2.20%，规则评分54分，等待股价站稳19.75元突破位。",
+      "support": 16.79,
+      "resistance": 23.05,
       "breakoutBuy": 19.75,
-      "target": 23.7,
-      "stopLoss": 16.25
+      "target": 23.05,
+      "stopLoss": 16.29
     },
     {
       "code": "600570",
@@ -297,41 +309,29 @@
           "code": "600570",
           "score": 86,
           "grade": "偏强"
+        },
+        {
+          "date": "2026-12-24",
+          "code": "600570",
+          "score": 86,
+          "grade": "偏强"
         }
       ],
       "modelLevel": "偏强",
       "confidence": 3,
-      "summary": "评分86分，近期小跌0.46%，关注能否突破24.40元阻力。",
-      "support": 18.16,
-      "resistance": 24.4,
+      "summary": "规则评分86分，但24.40元突破位紧邻24.80元阻力，需关注能否突破该区间。",
+      "support": 18.2,
+      "resistance": 24.8,
       "breakoutBuy": 24.4,
       "target": 26.35,
-      "stopLoss": 17.62
+      "stopLoss": 17.65
     }
   ],
   "picks": [
     {
-      "code": "600704",
-      "name": "物产中大",
-      "industry": "交通运输",
-      "score": 85,
-      "grade": "优秀",
-      "reasonTags": [
-        "估值低",
-        "交投活跃",
-        "成交活跃"
-      ],
-      "pattern": "突破前高",
-      "refPrice": 5.33,
-      "support": 4.79,
-      "breakoutBuy": 5.26,
-      "target": 5.68,
-      "stopLoss": 4.65
-    },
-    {
-      "code": "600036",
-      "name": "招商银行",
-      "industry": "银行",
+      "code": "002078",
+      "name": "太阳纸业",
+      "industry": "轻工制造",
       "score": 84,
       "grade": "优秀",
       "reasonTags": [
@@ -340,87 +340,105 @@
         "交投活跃"
       ],
       "pattern": "突破前高",
-      "refPrice": 43.92,
-      "support": 41.43,
-      "breakoutBuy": 43.62,
-      "target": 47.11,
-      "stopLoss": 40.19
+      "refPrice": 14.76,
+      "support": 13.21,
+      "breakoutBuy": 14.57,
+      "target": 15.74,
+      "stopLoss": 12.81
     },
     {
-      "code": "601318",
-      "name": "中国平安",
-      "industry": "非银金融",
-      "score": 80,
+      "code": "600761",
+      "name": "安徽合力",
+      "industry": "机械设备",
+      "score": 84,
       "grade": "优秀",
       "reasonTags": [
         "估值低",
+        "交投活跃",
+        "成交活跃"
+      ],
+      "pattern": "突破前高",
+      "refPrice": 16.94,
+      "support": 13.82,
+      "breakoutBuy": 16.39,
+      "target": 17.7,
+      "stopLoss": 13.41
+    },
+    {
+      "code": "600352",
+      "name": "浙江龙盛",
+      "industry": "基础化工",
+      "score": 80,
+      "grade": "优秀",
+      "reasonTags": [
         "成交活跃",
+        "估值低",
         "交投活跃"
       ],
       "pattern": "多因子优选",
-      "refPrice": 54.9,
-      "support": 52.96,
-      "breakoutBuy": 56.57,
-      "target": 61.1,
-      "stopLoss": 51.37
+      "refPrice": 11.86,
+      "support": 10.36,
+      "breakoutBuy": 12.0,
+      "target": 12.96,
+      "stopLoss": 10.05
     }
   ],
   "alertLevels": [
     {
-      "code": "600704",
+      "code": "002078",
       "type": "pullback",
-      "price": 4.79,
+      "price": 13.21,
       "direction": "down",
-      "text": "↓ 物产中大 {price}，回到回踩买点 4.79 附近。"
+      "text": "↓ 太阳纸业 {price}，回到回踩买点 13.21 附近。"
     },
     {
-      "code": "600704",
+      "code": "002078",
       "type": "breakout",
-      "price": 5.26,
+      "price": 14.57,
       "direction": "up",
-      "text": "↑ 物产中大 {price}，涨过突破买点 5.26，开始走强。"
+      "text": "↑ 太阳纸业 {price}，涨过突破买点 14.57，开始走强。"
     },
     {
-      "code": "600036",
+      "code": "600761",
       "type": "pullback",
-      "price": 41.43,
+      "price": 13.82,
       "direction": "down",
-      "text": "↓ 招商银行 {price}，回到回踩买点 41.43 附近。"
+      "text": "↓ 安徽合力 {price}，回到回踩买点 13.82 附近。"
     },
     {
-      "code": "600036",
+      "code": "600761",
       "type": "breakout",
-      "price": 43.62,
+      "price": 16.39,
       "direction": "up",
-      "text": "↑ 招商银行 {price}，涨过突破买点 43.62，开始走强。"
+      "text": "↑ 安徽合力 {price}，涨过突破买点 16.39，开始走强。"
     },
     {
-      "code": "601318",
+      "code": "600352",
       "type": "pullback",
-      "price": 52.96,
+      "price": 10.36,
       "direction": "down",
-      "text": "↓ 中国平安 {price}，回到回踩买点 52.96 附近。"
+      "text": "↓ 浙江龙盛 {price}，回到回踩买点 10.36 附近。"
     },
     {
-      "code": "601318",
+      "code": "600352",
       "type": "breakout",
-      "price": 56.57,
+      "price": 12.0,
       "direction": "up",
-      "text": "↑ 中国平安 {price}，涨过突破买点 56.57，开始走强。"
+      "text": "↑ 浙江龙盛 {price}，涨过突破买点 12.00，开始走强。"
     },
     {
       "code": "002265",
       "type": "support",
-      "price": 17.65,
+      "price": 18.1,
       "direction": "down",
-      "text": "⚠ 建设工业 {price}，跌破支撑 17.65。"
+      "text": "⚠ 建设工业 {price}，跌破支撑 18.10。"
     },
     {
       "code": "002265",
       "type": "stopLoss",
-      "price": 17.12,
+      "price": 17.56,
       "direction": "down",
-      "text": "⚠ 建设工业 {price}，跌破止损 17.12。"
+      "text": "⚠ 建设工业 {price}，跌破止损 17.56。"
     },
     {
       "code": "002265",
@@ -432,16 +450,16 @@
     {
       "code": "002896",
       "type": "support",
-      "price": 49.34,
+      "price": 49.65,
       "direction": "down",
-      "text": "⚠ 中大力德 {price}，跌破支撑 49.34。"
+      "text": "⚠ 中大力德 {price}，跌破支撑 49.65。"
     },
     {
       "code": "002896",
       "type": "stopLoss",
-      "price": 47.86,
+      "price": 48.16,
       "direction": "down",
-      "text": "⚠ 中大力德 {price}，跌破止损 47.86。"
+      "text": "⚠ 中大力德 {price}，跌破止损 48.16。"
     },
     {
       "code": "002896",
@@ -453,37 +471,37 @@
     {
       "code": "600489",
       "type": "support",
-      "price": 16.75,
+      "price": 16.79,
       "direction": "down",
-      "text": "⚠ 中金黄金 {price}，跌破支撑 16.75。"
+      "text": "⚠ 中金黄金 {price}，跌破支撑 16.79。"
     },
     {
       "code": "600489",
       "type": "stopLoss",
-      "price": 16.25,
+      "price": 16.29,
       "direction": "down",
-      "text": "⚠ 中金黄金 {price}，跌破止损 16.25。"
+      "text": "⚠ 中金黄金 {price}，跌破止损 16.29。"
     },
     {
       "code": "600489",
       "type": "target",
-      "price": 23.7,
+      "price": 23.05,
       "direction": "up",
-      "text": "↑ 中金黄金 {price}，到达目标 23.70。"
+      "text": "↑ 中金黄金 {price}，到达目标 23.05。"
     },
     {
       "code": "600570",
       "type": "support",
-      "price": 18.16,
+      "price": 18.2,
       "direction": "down",
-      "text": "⚠ 恒生电子 {price}，跌破支撑 18.16。"
+      "text": "⚠ 恒生电子 {price}，跌破支撑 18.20。"
     },
     {
       "code": "600570",
       "type": "stopLoss",
-      "price": 17.62,
+      "price": 17.65,
       "direction": "down",
-      "text": "⚠ 恒生电子 {price}，跌破止损 17.62。"
+      "text": "⚠ 恒生电子 {price}，跌破止损 17.65。"
     },
     {
       "code": "600570",
@@ -494,8 +512,8 @@
     }
   ],
   "scorecard": {
-    "total": 35,
-    "sampleDays": 11,
+    "total": 38,
+    "sampleDays": 12,
     "triggered": 0,
     "targetFirst": 0,
     "stopFirst": 0,
