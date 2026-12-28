@@ -39,3 +39,6 @@
 {"date": "2026-12-25", "code": "600036", "name": "招商银行", "industry": "银行", "score": 84, "ref_price": 44.09, "buy_point_pullback": 41.43, "buy_point_breakout": 43.94, "target": 47.46, "stop_loss": 40.19}
 {"date": "2026-12-25", "code": "600018", "name": "上港集团", "industry": "交通运输", "score": 82, "ref_price": 6.23, "buy_point_pullback": 5.81, "buy_point_breakout": 6.15, "target": 6.64, "stop_loss": 5.64}
 {"date": "2026-12-25", "code": "002078", "name": "太阳纸业", "industry": "轻工制造", "score": 80, "ref_price": 14.99, "buy_point_pullback": 13.21, "buy_point_breakout": 15.38, "target": 16.61, "stop_loss": 12.81}
+{"date": "2026-12-28", "code": "601169", "name": "北京银行", "industry": "银行", "score": 91, "ref_price": 6.28, "buy_point_pullback": 6.02, "buy_point_breakout": 6.28, "target": 6.78, "stop_loss": 5.84}
+{"date": "2026-12-28", "code": "601919", "name": "中远海控", "industry": "交通运输", "score": 88, "ref_price": 18.85, "buy_point_pullback": 17.12, "buy_point_breakout": 18.46, "target": 19.94, "stop_loss": 16.61}
+{"date": "2026-12-28", "code": "601668", "name": "中国建筑", "industry": "建筑装饰", "score": 88, "ref_price": 4.8, "buy_point_pullback": 4.5, "buy_point_breakout": 4.9, "target": 5.29, "stop_loss": 4.37}
